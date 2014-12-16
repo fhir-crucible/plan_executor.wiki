@@ -15,16 +15,16 @@ Conformance Testing
 Resource Testing
 ----------------
 - [x] create [`BI01`,`CR01`,`CR02`,`CR03`,`CR04`,`CT05`]
-- update [`BI02`,`UP01`,`UP02`]
-- read [`BI02`,`R001`,`R002`,`R003`,`R004`]
-- read (type) [`BU02`]
-- delete [`BI03`,`DE01`,`DE02`]
-- validate [`V001`,`V002`,`V003`,`V004`]
+- [x] update [`BI02`,`UP01`,`UP02`]
+- [x] read [`BI02`,`R001`,`R002`,`R003`,`R004`]
+- [x] read (type) [`BU02`]
+- [x] delete [`BI03`,`DE01`,`DE02`]
+- [x] validate [`V001`,`V002`,`V003`,`V004`]
 
 History Testing
 --------------
-- vread [`HI03`]
-- history [`HI01`,`HI02`,`HI03`,`HI04`,`HI05`,`HI06`,`HI07`,`HI08`,`HI09`,`HI10`,`HI11`]
+- [x] vread [`HI03`]
+- [x] history [`HI01`,`HI02`,`HI03`,`HI04`,`HI05`,`HI06`,`HI07`,`HI08`,`HI09`,`HI10`,`HI11`]
 - TBD
 
 Search Testing
@@ -80,9 +80,9 @@ The FHIR spec lists three [common use-cases](http://hl7.org/implement/standards/
 
 Format Testing
 --------------
-- xml support [`CT01`,`CT02`]
-- json support [`CT03`,`CT04`]
-- xml & json equality
+- [x] xml support [`CT01`,`CT02`]
+- [x] json support [`CT03`,`CT04`]
+- [x] xml & json equality
 
 Messaging/Mailbox Testing
 -------------------------
