@@ -25,7 +25,6 @@ History Testing
 --------------
 - [x] vread [`HI03`]
 - [x] history [`HI01`,`HI02`,`HI03`,`HI04`,`HI05`,`HI06`,`HI07`,`HI08`,`HI09`,`HI10`,`HI11`]
-- TBD
 
 Search Testing
 --------------
