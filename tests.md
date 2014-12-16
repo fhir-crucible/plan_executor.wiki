@@ -14,7 +14,7 @@ Conformance Testing
 
 Resource Testing
 ----------------
-- create [`BI01`,`CR01`,`CR02`,`CR03`,`CR04`,`CT05`]
+- [x] create [`BI01`,`CR01`,`CR02`,`CR03`,`CR04`,`CT05`]
 - update [`BI02`,`UP01`,`UP02`]
 - read [`BI02`,`R001`,`R002`,`R003`,`R004`]
 - read (type) [`BU02`]
