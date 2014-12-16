@@ -1,6 +1,4 @@
-[Looking for general interoperability and implementation issues?](https://gitlab.mitre.org/tof/tof/wikis/home)
 
-[Looking for future / road map information?](future)
 ***
 Codes below (e.g. `CR01`) reference Sprinkler test IDs.
 
