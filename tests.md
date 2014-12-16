@@ -1,5 +1,4 @@
 
-***
 Codes below (e.g. `CR01`) reference Sprinkler test IDs.
 
 Baseline Testing
